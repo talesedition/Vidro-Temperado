@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vidro.terblinenergia.com/sitemap.xml
+Sitemap: https://terblin-vidro-temperado.vercel.app/sitemap.xml
