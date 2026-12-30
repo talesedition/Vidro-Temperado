@@ -77,15 +77,15 @@ Sim, fabricamos e instalamos portas sob medida para casas, apartamentos, lojas, 
 
 ## Páginas deste site
 
-- [Portas em Vidro Temperado Sob Medida em Saquarema](https://terblin-vidro-temperado.vercel.app/): Portas de correr, de abrir e pivotantes para casa e comércio. Orçamento pelo WhatsApp.
+- [Portas em Vidro Temperado Sob Medida em Saquarema](https://vidro.terblin.com.br/): Portas de correr, de abrir e pivotantes para casa e comércio. Orçamento pelo WhatsApp.
 
 ## Outros serviços da Terblin
 
-- [Box de Vidro para Banheiro Sob Medida em Saquarema](https://terblin-box-banheiro.vercel.app/): Box de correr, de canto, de abrir e até o teto. Orçamento rápido pelo WhatsApp.
-- [Portas de Alumínio Sob Medida em Saquarema](https://terblin-portas.vercel.app/): Portas de alumínio sociais, de correr, balcão e com grade, direto da serralheria. Orçamento pelo WhatsApp.
-- [Portões de Garagem Sob Medida em Saquarema](https://terblin-portoes.vercel.app/): Portões de correr e de abrir em alumínio, direto da serralheria. Orçamento pelo WhatsApp.
+- [Box de Vidro para Banheiro Sob Medida em Saquarema](https://box.terblin.com.br/): Box de correr, de canto, de abrir e até o teto. Orçamento rápido pelo WhatsApp.
+- [Portas de Alumínio Sob Medida em Saquarema](https://portas.terblin.com.br/): Portas de alumínio sociais, de correr, balcão e com grade, direto da serralheria. Orçamento pelo WhatsApp.
+- [Portões de Garagem Sob Medida em Saquarema](https://portoes.terblin.com.br/): Portões de correr e de abrir em alumínio, direto da serralheria. Orçamento pelo WhatsApp.
 
 ## Optional
 
-- [Política de Privacidade](https://terblin-vidro-temperado.vercel.app/politica-de-privacidade/): como a Terblin trata os dados de quem visita o site e pede orçamento (LGPD)
-- [Termos de Uso](https://terblin-vidro-temperado.vercel.app/termos-de-uso/): condições de uso do site e dos orçamentos
+- [Política de Privacidade](https://vidro.terblin.com.br/politica-de-privacidade/): como a Terblin trata os dados de quem visita o site e pede orçamento (LGPD)
+- [Termos de Uso](https://vidro.terblin.com.br/termos-de-uso/): condições de uso do site e dos orçamentos
